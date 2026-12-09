@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northtowns Remodeling</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: #163b5a;
+      color: #ffffff;
+    }
+
+    .hero {
+      min-height: 100vh;
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 60px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+    }
+
+    /* Left Side */
+    .left-box {
+      max-width: 620px;
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #3b5870;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+
+    .stars {
+      color: #f4b400;
+    }
+
+    .rating-pill img {
+      height: 16px;
+      vertical-align: middle;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .desc {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #c8d4de;
+      margin-bottom: 22px;
+    }
+
+    .motto {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #c9a23f;
+    }
+
+    /* Right Side (1985) */
+    .right-box {
+      text-align: right;
+    }
+
+    .since {
+      font-size: 18px;
+      color: #5c7065;
+      text-align: left;
+      margin-bottom: -15px;
+    }
+
+    .year {
+      font-size: 190px;
+      font-weight: 500;
+      line-height: 1;
+      color: #5c7065;
+      border-bottom: 1px solid #6b6e52;
+      padding-bottom: 15px;
+    }
+
+    /* Bottom Arrow */
+    .arrow {
+      position: absolute;
+      bottom: 30px;
+      left: 40px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 22px;
+    }
+
+    /* Mobile View */
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      .year {
+        font-size: 110px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <!-- Left Content -->
+    <div class="left-box">
+      <div class="rating-pill">
+        <strong>4.9</strong>
+        <span class="stars">★★★★★</span>
+        <span>|</span>
+        <span>Rated on</span>
+        <img src="google.png" alt="Google" />
+      </div>
+
+      <h1>Trusted Home Remodeling<br>Experts in Buffalo-Niagara</h1>
+
+      <p class="desc">
+        For over 40 years, Northtowns Remodeling has been transforming homes with quality
+        craftsmanship, premium materials, and expert design. Our team is dedicated to
+        helping homeowners bring their vision to life—whether it’s a kitchen upgrade, a full
+        home addition, or a basement transformation.
+      </p>
+
+      <p class="motto">
+        We believe in honest work, seamless project execution,<br>
+        and delivering results that stand the test of time.
+      </p>
+    </div>
+
+    <!-- Right Content -->
+    <div class="right-box">
+      <div class="since">Building since</div>
+      <div class="year">1985</div>
+    </div>
+
+    <!-- Scroll Down Arrow -->
+    <a href="#next" class="arrow">↓</a>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About page</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <div class="logo-area">
+            <div class="logo-icon">
+                <img src="img/logo.png" alt="logo">
+            </div>
+            <div class="header-logo-text">
+                <h1>Lane4</h1>
+                <span>Furnichers</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Services</a>
+            <a href="#">Reviews</a>
+            <a href="#">Gallery</a>
+            <a href="#">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="#" class="btn-quote">Get a Free Quote</a>
+        </nav>
+    </header>
+    <!-- <div class="hero">
+        <div class="left-content">
+            <div id="google">
+                <div class="rating-badge"> <span class="rating-score">4.9</span>
+                    <div class="stars">
+                        <img src="img/star.png" alt="Star">
+                        <img src="img/star.png" alt="Star">
+                        <img src="img/star.png" alt="Star">
+                        <img src="img/star.png" alt="Star">
+                        <img src="img/star.png" alt="Star">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="rated-text"> <span>Rated on</span>
+                        <img src="img/google logo.png" alt="Google" class="google-logo">
+                    </div>
+                </div>
+            </div>
+            <h1>Trusted Home Remodeling Experts in Buffalo-Niagara</h1>
+            <p> For over 40 years, Northtowns Remodeling has been transforming homes with quality craftsmanship, premium
+                materials, and expert design. Our team is dedicated to helping homeowners bring their vision to
+                life—whether it's a kitchen upgrade, a full home addition, or a basement transformation. </p>
+            <p class="gold-text"> We believe in honest work, seamless project execution, and delivering results that
+                stand the test of time. </p>
+
+            <div class="right-content">
+            <div class="since">Building since</div>
+            <div class="year">1985</div>
+            <div class="ruler"></div>
+        </div>    
+            <div class="arrow">
+                <img src="img/arrow-down.png" alt="Arrow">
+
+            </div>
+        </div>
+        
+    </div> -->
+    <section class="hero">
+
+        <div class="left-box">
+            <div class="rating-pill">
+                <strong>4.9</strong>
+                <span class="stars">★★★★★</span>
+                <span>|</span>
+                <span>Rated on</span>
+                <img src="google.png" alt="Google" />
+            </div>
+
+            <h1>Trusted Home Remodeling<br>Experts in Buffalo-Niagara</h1>
+
+            <p class="desc">
+                For over 40 years, Northtowns Remodeling has been transforming homes with quality
+                craftsmanship, premium materials, and expert design. Our team is dedicated to
+                helping homeowners bring their vision to life—whether it’s a kitchen upgrade, a full
+                home addition, or a basement transformation.
+            </p>
+
+            <p class="motto">
+                We believe in honest work, seamless project execution,<br>
+                and delivering results that stand the test of time.
+            </p>
+        </div>
+
+
+        <div class="right-box">
+            <div class="since">Building since</div>
+            <div class="year">1985</div>
+        </div>
+
+
+        <a href="#next" class="arrow">↓</a>
+    </section>
+
+    <section class="trust-section">
+
+        <h1>Why Homeowners Trust<br>Northtowns Remodeling</h1>
+
+        <p class="sub-title">
+            We take pride in delivering high-quality, custom remodeling<br>
+            solutions backed by decades of expertise.
+        </p>
+    </section>
+    <div class="trust-grid">
+
+        <div class="card card1">
+            <h3>40+ Years of<br>Experience</h3>
+            <p>A legacy of craftsmanship<br>you can trust.</p>
+        </div>
+
+        <div class="card card2">
+            <h3>Local Experts in<br>Buffalo-Niagara</h3>
+            <p>Deeply rooted in the<br>community.</p>
+        </div>
+
+        <div class="card card3">
+            <h3>Fully Licensed &<br>Insured</h3>
+            <p>Professional, insured, and<br>built to last.</p>
+        </div>
+
+        <div class="card card4">
+            <h3>High-Quality<br>Craftsmanship</h3>
+            <p>With a custom approach —<br>Tailored solutions for every home.</p>
+        </div>
+
+    </div>
+     <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name*</label>
+                        <input type="text" id="name" placeholder="Jane Smith" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="email">Email address*</label>
+                            <input type="email" id="email" placeholder="Email address" required>
+                        </div>
+                        <div class="form-group half">
+                            <label for="phone">Phone number (Optional)</label>
+                            <input type="tel" id="phone" placeholder="Phone number">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="work-type">Type of work*</label>
+                        <select id="work-type" required>
+                            <option value="" disabled selected></option>
+                            <option value="remodel">Remodeling</option>
+                            <option value="addition">Home Addition</option>
+                            <option value="kitchen">Kitchen & Bath</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group address-col">
+                            <label for="address">Address (Optional)</label>
+                            <input type="text" id="address" placeholder="Address">
+                        </div>
+                        <div class="form-group zip-col">
+                            <label for="zip">ZIP Code*</label>
+                            <input type="text" id="zip" placeholder="ZIP Code" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message*</label>
+                        <textarea id="message" rows="4" placeholder="Message" required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            You agree to our friendly <a href="#" target="_blank">privacy policy</a>.
+                        </label>
+                    </div>
+
+                    
+                </form>
+
+               
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2922.316!2d-78.879!3d43.025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDAxJzMwLjAiTiA3OMKwNTInNDQuNCJXw!5e0!3m2!1sen!2sus!4v1!5m2!1sen!2sus" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-area">
+                    <div class="logo-icon">
+                        <img src="img/logo.png" alt="Lane4 Furnishers logo">
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand-name">Lane4</span>
+                        <span class="brand-sub">Furnishers</span>
+                    </div>
+                </div>
+            </div>
+            <p>Transforming Homes with 40+ Years of Remodeling Excellence</p>
+        </div>
+
+        <div class="footer-bottom">
+            <a href="#">Terms &amp; Policies</a>
+            <p>Northtowns Remodeling Corp. &copy; 2026</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

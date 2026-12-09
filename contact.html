@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form & Map</title>
+     <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+      <header>
+        <div class="logo-area">
+            <div class="logo-icon">
+                <img src="img/logo.png" alt="logo">
+            </div>
+            <div class="header-logo-text">
+                <h1>Lane4</h1>
+                <span>Furnichers</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Services</a>
+            <a href="#">Reviews</a>
+            <a href="#">Gallery</a>
+            <a href="#">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="#" class="btn-quote">Get a Free Quote</a>
+        </nav>
+    </header>
+   <section class="contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h1>We’d love to hear from you</h1>
+                <p>Please fill out this form or call us.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>Our friendly team is here to help.</p>
+                    <a href="mailto:info@northtownsremodeling.com">info@northtownsremodeling.com</a>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p>Mon-Fri from 8am to 5pm.</p>
+                    <a href="tel:+17168763300">+1 716 876 3300</a>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Office</h3>
+                    <p>Come say hello at our office HQ.</p>
+                    <a href="https://maps.google.com/?q=524+Main+St,+Tonawanda,+NY+14150,+US" target="_blank" rel="noopener">
+                        524 Main St, Tonawanda, NY 14150, US
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name*</label>
+                        <input type="text" id="name" placeholder="Jane Smith" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="email">Email address*</label>
+                            <input type="email" id="email" placeholder="Email address" required>
+                        </div>
+                        <div class="form-group half">
+                            <label for="phone">Phone number (Optional)</label>
+                            <input type="tel" id="phone" placeholder="Phone number">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="work-type">Type of work*</label>
+                        <select id="work-type" required>
+                            <option value="" disabled selected></option>
+                            <option value="remodel">Remodeling</option>
+                            <option value="addition">Home Addition</option>
+                            <option value="kitchen">Kitchen & Bath</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group address-col">
+                            <label for="address">Address (Optional)</label>
+                            <input type="text" id="address" placeholder="Address">
+                        </div>
+                        <div class="form-group zip-col">
+                            <label for="zip">ZIP Code*</label>
+                            <input type="text" id="zip" placeholder="ZIP Code" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message*</label>
+                        <textarea id="message" rows="4" placeholder="Message" required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            You agree to our friendly <a href="#" target="_blank">privacy policy</a>.
+                        </label>
+                    </div>
+
+                    
+                </form>
+
+               
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2922.316!2d-78.879!3d43.025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDAxJzMwLjAiTiA3OMKwNTInNDQuNCJXw!5e0!3m2!1sen!2sus!4v1!5m2!1sen!2sus" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-area">
+                    <div class="logo-icon">
+                        <img src="img/logo.png" alt="Lane4 Furnishers logo">
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand-name">Lane4</span>
+                        <span class="brand-sub">Furnishers</span>
+                    </div>
+                </div>
+            </div>
+            <p>Transforming Homes with 40+ Years of Remodeling Excellence</p>
+        </div>
+
+        <div class="footer-bottom">
+            <a href="#">Terms &amp; Policies</a>
+            <p>Northtowns Remodeling Corp. &copy; 2026</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+    
+</body>
+</html>
